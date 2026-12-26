@@ -24,7 +24,7 @@ The tests were spread over several posts, so I put everything together here.
 | Copy | How I checked it | Result |
 |---|---|---|
 | Restic, on the 4 TB disk | I pulled everything onto another disk and compared it with the original | 458,423 identical, 0 differences |
-| Windows folder, on Google Drive | I compared the MD5 of every file with the one Google keeps | 35,494 identical, 0 differences |
+| My Windows user files (Documents, Pictures, Videos), on Google Drive | I compared the MD5 of every file with the one Google keeps | 35,494 identical, 0 differences |
 | 3D assets, on the cold disk | I read the whole disk back and compared it with the original | 146,734 files, 0 missing, 0 different |
 
 (The MD5 is the file's fingerprint: if the content changes, it changes.)
@@ -58,7 +58,7 @@ So it will be **streaming** mode: the files show up in Windows, but they are onl
 
 The full test finished on December 2. From then until December 26:
 
-- **Cloud:** the sync of the Windows folder ran 16 times, without a single error. Only 3 times there was something new to send.
+- **Cloud:** the sync of the Windows user files ran 16 times, without a single error. Only 3 times there was something new to send.
 - **Restic:** 2 backups, on the 5th and the 16th.
 
 That is not many restic backups, and it is on purpose. I do not always leave the PC on and, with everything tested, I started switching the backup disk on only when something important changes. In part 15 I explain what I gain and what I lose with that.

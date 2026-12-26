@@ -25,7 +25,7 @@ Os testes estavam espalhados por vários posts, então juntei tudo aqui.
 | Cópia | Como conferi | Resultado |
 |---|---|---|
 | Restic, no HD de 4 TB | Tirei tudo para outro HD e comparei com o original | 458.423 iguais, 0 diferenças |
-| Pasta do Windows, no Google Drive | Comparei o MD5 de cada arquivo com o que o Google guarda | 35.494 iguais, 0 diferenças |
+| Meus arquivos de usuário do Windows (Documentos, Imagens, Vídeos), no Google Drive | Comparei o MD5 de cada arquivo com o que o Google guarda | 35.494 iguais, 0 diferenças |
 | Assets 3D, no disco frio | Li o disco inteiro de volta e comparei com o original | 146.734 arquivos, 0 faltando, 0 diferentes |
 
 (O MD5 é a impressão digital do arquivo: se o conteúdo muda, ele muda.)
@@ -59,7 +59,7 @@ Então vai ser no modo **streaming**: os arquivos aparecem no Windows, mas só s
 
 O teste completo terminou em 2 de dezembro. De lá até 26 de dezembro:
 
-- **Nuvem:** o sync da pasta do Windows rodou 16 vezes, sem nenhum erro. Só 3 vezes tinha algo novo para mandar.
+- **Nuvem:** o sync dos arquivos de usuário do Windows rodou 16 vezes, sem nenhum erro. Só 3 vezes tinha algo novo para mandar.
 - **Restic:** 2 backups, nos dias 5 e 16.
 
 São poucos backups do restic, e é de propósito. Nem sempre deixo o PC ligado e, com tudo testado, passei a ligar o HD de backup só quando muda alguma coisa importante. Na parte 15 eu conto o que ganho e o que perco com isso.
