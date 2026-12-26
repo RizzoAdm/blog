@@ -46,7 +46,7 @@ The third one protects nothing: the mirror and restic already keep the folder. I
 I decided every folder has **one home only**:
 
 - **Live folder** (I or someone else still edits it, it is shared, I use it day to day): the home is **Google Drive**. The local copy is the mirror, which restic backs up every night. The archive copy goes. Whatever exists only there was deleted in the cloud on purpose and does not come back.
-- **Archive**: the home is the **Acervo**. The folder leaves Drive and joins the cloud backup, like my Windows profile folder. That way it still has a copy outside the house.
+- **Archive**: the home is the **Acervo**. The folder leaves Drive and joins the cloud backup, like my Windows user files. That way it still has a copy outside the house.
 
 ![IMAGE: one home per folder, Drive or archive](/blog/images/home-backup-part-10/10a-casas.png)
 

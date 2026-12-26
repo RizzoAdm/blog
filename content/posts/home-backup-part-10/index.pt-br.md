@@ -47,7 +47,7 @@ A terceira não protege nada: o espelho e o restic já guardam a pasta. Ela só 
 Decidi que cada pasta tem **uma casa só**:
 
 - **Pasta viva** (eu ou outra pessoa ainda edita, compartilhada, uso no dia a dia): a casa é o **Google Drive**. A cópia local é o espelho, que o restic guarda toda noite. A cópia no Acervo sai. O que só existe nela foi apagado de propósito na nuvem e não volta.
-- **Arquivo morto**: a casa é o **Acervo**. A pasta sai do Drive e entra no backup da nuvem, como a pasta do meu perfil do Windows. Assim ela continua tendo uma cópia fora de casa.
+- **Arquivo morto**: a casa é o **Acervo**. A pasta sai do Drive e entra no backup da nuvem, como os meus arquivos de usuário do Windows. Assim ela continua tendo uma cópia fora de casa.
 
 ![IMAGEM: uma casa por pasta, Drive ou Acervo](/blog/images/home-backup-part-10/10a-casas.png)
 

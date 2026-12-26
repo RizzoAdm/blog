@@ -38,7 +38,7 @@ Testei com programas falsos no lugar do systemd, em 7 casos (dock desligada, bac
 
 Na parte 11, tirei 29 mil arquivos do Acervo. A trava de encolhimento (da [parte 8](/blog/pt-br/artigos/backup-parte-8-excecoes-e-trava/)) para tudo se um backup novo tiver menos de 90% dos arquivos do anterior. A conta era chegar perto desse limite sem passar.
 
-Deu 458.415 arquivos, 94% dos 485.950 de antes. A trava não disparou, a limpeza dos snapshots antigos rodou normalmente, e esse virou o número de referência para as próximas noites. O espelho do Drive (1h) e a cópia da minha pasta de usuário para a nuvem (3h30) também rodaram sem erro. A primeira limpeza mensal das versões na nuvem não achou nada para apagar, porque ainda não existe nenhuma versão.
+Deu 458.415 arquivos, 94% dos 485.950 de antes. A trava não disparou, a limpeza dos snapshots antigos rodou normalmente, e esse virou o número de referência para as próximas noites. O espelho do Drive (1h) e a cópia dos meus arquivos de usuário do Windows para a nuvem (3h30) também rodaram sem erro. A primeira limpeza mensal das versões na nuvem não achou nada para apagar, porque ainda não existe nenhuma versão.
 
 ## Apagar as quarentenas (e a contagem que mostrou que não tinha acabado)
 

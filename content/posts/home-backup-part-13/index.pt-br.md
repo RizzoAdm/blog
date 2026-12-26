@@ -19,7 +19,7 @@ Na [parte 12](/blog/pt-br/artigos/backup-parte-12-aviso-imediato/), terminei com
 
 O PC não estava desligado: estava suspenso. Liguei a dock e acordei o PC. Na hora, todos os jobs agendados que tinham perdido o horário dispararam juntos, no mesmo segundo. O aviso do backup apareceu ("não rodou"), eu fechei, e segundos depois o HD montou e o backup rodou normalmente. Foi alarme falso.
 
-Olhando os logs, achei mais dois problemas da mesma causa. O espelho do Google Drive e a cópia da minha pasta de usuário para a nuvem falharam em 2 segundos, sem escrever nada no log deles. Os dois usam o `systemd-inhibit` (o comando que impede o PC de suspender enquanto o job roda), e o sistema recusou o pedido porque ainda estava terminando de acordar.
+Olhando os logs, achei mais dois problemas da mesma causa. O espelho do Google Drive e a cópia dos meus arquivos de usuário do Windows para a nuvem falharam em 2 segundos, sem escrever nada no log deles. Os dois usam o `systemd-inhibit` (o comando que impede o PC de suspender enquanto o job roda), e o sistema recusou o pedido porque ainda estava terminando de acordar.
 
 O conserto:
 

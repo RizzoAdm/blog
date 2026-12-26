@@ -67,4 +67,4 @@ On its first real test it failed: the versions folder does not exist yet, becaus
 
 ## Next step
 
-The copies are in place: the main disk, restic at home and the Windows folder in the cloud. The photos already live in Google Photos, and the old work stays in the cold archive. What is missing is proof that all of it comes back. So far, my only restore test was small: 19 random files, compared by MD5. The next step is to restore a whole folder to a separate place and check it file by file against the original.
+The copies are in place: the main disk, restic at home and the Windows user files in the cloud. The photos already live in Google Photos, and the old work stays in the cold archive. What is missing is proof that all of it comes back. So far, my only restore test was small: 19 random files, compared by MD5. The next step is to restore a whole folder to a separate place and check it file by file against the original.

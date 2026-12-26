@@ -18,7 +18,7 @@ In [part 12](/blog/posts/home-backup-part-12/), I ended with two tasks: the full
 
 The PC was not off: it was suspended. I switched the dock on and woke the PC up. Right then, every scheduled job that had missed its time fired at once, in the same second. The backup warning showed up ("did not run"), I closed it, and a few seconds later the disk mounted and the backup ran normally. It was a false alarm.
 
-Looking at the logs, I found two more problems with the same cause. The Google Drive mirror and the cloud copy of my user folder failed in 2 seconds, without writing anything to their logs. Both use `systemd-inhibit` (the command that keeps the PC from suspending while the job runs), and the system refused the request because it was still finishing waking up.
+Looking at the logs, I found two more problems with the same cause. The Google Drive mirror and the cloud copy of my Windows user files failed in 2 seconds, without writing anything to their logs. Both use `systemd-inhibit` (the command that keeps the PC from suspending while the job runs), and the system refused the request because it was still finishing waking up.
 
 The fix:
 

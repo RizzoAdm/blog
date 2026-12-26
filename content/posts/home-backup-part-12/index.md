@@ -37,7 +37,7 @@ I tested it with fake programs in place of systemd, in 7 cases (dock off, failed
 
 In part 11, I removed 29 thousand files from the archive. The shrink guard (from [part 8](/blog/posts/home-backup-part-8/)) stops everything if a new backup has fewer than 90% of the files of the previous one. The math said it would get close to that limit without crossing it.
 
-It came out at 458,415 files, 94% of the 485,950 before. The guard did not trigger, the clean-up of old snapshots ran normally, and this became the reference number for the next nights. The Drive mirror (1 AM) and the copy of my user folder to the cloud (3:30 AM) also ran without errors. The first monthly clean-up of the versions in the cloud found nothing to delete, because there is no version yet.
+It came out at 458,415 files, 94% of the 485,950 before. The guard did not trigger, the clean-up of old snapshots ran normally, and this became the reference number for the next nights. The Drive mirror (1 AM) and the copy of my Windows user files to the cloud (3:30 AM) also ran without errors. The first monthly clean-up of the versions in the cloud found nothing to delete, because there is no version yet.
 
 ## Deleting the quarantines (and the count that showed it was not done)
 

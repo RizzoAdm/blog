@@ -10,7 +10,7 @@ tags:
   - google-drive
   - systemd
   - homelab
-summary: "Desisti do terceiro disco em casa e mandei a pasta do meu perfil do Windows para o Google Drive: cópia simples, conferida arquivo por arquivo, todo dia às 3h30, com uma permissão que não deixa o script tocar no resto do Drive."
+summary: "Desisti do terceiro disco em casa e mandei os meus arquivos de usuário do Windows para o Google Drive: cópia simples, conferida arquivo por arquivo, todo dia às 3h30, com uma permissão que não deixa o script tocar no resto do Drive."
 comments: true
 ---
 
@@ -32,16 +32,16 @@ Também pedi mais uma amostra de 20 pares das quase duplicatas: os 10 com maior 
 
 ![IMAGEM: o que cabe no 1 TB](/blog/images/home-backup-part-7/7a-nucleo-nao-cabe.png)
 
-Medi pelo catálogo o tamanho **único** de cada combinação de pastas (cada MD5 contado uma vez, como o restic faz). O núcleo básico (documentos, a pasta do Windows, os arquivos de outro computador e a home do Linux) dava 464 GiB, metade do disco. Qualquer coisa a mais estourava:
+Medi pelo catálogo o tamanho **único** de cada combinação de pastas (cada MD5 contado uma vez, como o restic faz). O núcleo básico (documentos, os arquivos de usuário do Windows, os arquivos de outro computador e a home do Linux) dava 464 GiB, metade do disco. Qualquer coisa a mais estourava:
 
 - com os trabalhos 3D: 1.208 GiB;
 - com as fotos e vídeos sem o Google Photos: 971 GiB.
 
 Então mudei de ideia. Duas cópias em casa (o disco principal e o disco do restic) bastam. O que falta no 3-2-1 é **a cópia fora de casa**, e para isso eu já pago 2 TB de Google Drive, com 1,1 TiB livre.
 
-## A pasta do Windows na nuvem
+## Os arquivos de usuário do Windows na nuvem
 
-Comecei pela pasta do meu perfil do Windows (Documentos, Imagens, Vídeos): 52,6 GiB. Algumas escolhas:
+Comecei pelos meus arquivos de usuário do Windows (Documentos, Imagens, Vídeos): 52,6 GiB. Algumas escolhas:
 
 1. **Cópia simples, legível no Drive.** Abro qualquer arquivo pelo celular, sem restaurar nada. O preço é que não há criptografia.
 2. **`rclone sync` com pasta de versões.** A nuvem fica igual ao disco, mas o que seria apagado ou sobrescrito vai para uma pasta com a data (`_versoes/2026-11-27/`) em vez de sumir. Versões com mais de 6 meses saem.

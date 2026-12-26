@@ -68,4 +68,4 @@ No primeiro teste de verdade, ele falhou: a pasta de versões ainda não existe,
 
 ## Próximo passo
 
-As cópias estão no lugar: o disco principal, o restic em casa e a pasta do Windows na nuvem. As fotos já ficam no Google Photos, e os trabalhos antigos ficam no arquivo frio. O que falta é provar que tudo isso volta. Até agora, o único teste de restauração que fiz foi pequeno: 19 arquivos sorteados, comparados pelo MD5. O próximo passo é restaurar uma pasta inteira, num lugar separado, e conferir arquivo por arquivo contra o original.
+As cópias estão no lugar: o disco principal, o restic em casa e os arquivos de usuário do Windows na nuvem. As fotos já ficam no Google Photos, e os trabalhos antigos ficam no arquivo frio. O que falta é provar que tudo isso volta. Até agora, o único teste de restauração que fiz foi pequeno: 19 arquivos sorteados, comparados pelo MD5. O próximo passo é restaurar uma pasta inteira, num lugar separado, e conferir arquivo por arquivo contra o original.

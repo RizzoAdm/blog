@@ -9,7 +9,7 @@ tags:
   - google-drive
   - systemd
   - homelab
-summary: "I gave up on a third disk at home and sent my Windows profile folder to Google Drive: a plain copy, checked file by file, every day at 3:30 a.m., with a permission that keeps the script away from the rest of the Drive."
+summary: "I gave up on a third disk at home and sent my Windows user files to Google Drive: a plain copy, checked file by file, every day at 3:30 a.m., with a permission that keeps the script away from the rest of the Drive."
 comments: true
 ---
 
@@ -31,16 +31,16 @@ I also asked for one more sample of 20 near-duplicate pairs: the 10 with the lar
 
 ![IMAGE: what fits on the 1 TB](/blog/images/home-backup-part-7/7a-nucleo-nao-cabe.png)
 
-I used the catalog to measure the **unique** size of each combination of folders (each MD5 counted once, the way restic does). The basic core set (documents, the Windows folder, the files from another computer and the Linux home folder) came to 464 GiB, half the disk. Anything more blew past it:
+I used the catalog to measure the **unique** size of each combination of folders (each MD5 counted once, the way restic does). The basic core set (documents, the Windows user files, the files from another computer and the Linux home folder) came to 464 GiB, half the disk. Anything more blew past it:
 
 - with the 3D work: 1,208 GiB;
 - with photos and videos, without Google Photos: 971 GiB.
 
 So I changed my mind. Two copies at home (the main disk and the restic disk) are enough. What 3-2-1 is still missing is **the copy outside the house**, and I already pay for 2 TB of Google Drive, with 1.1 TiB free.
 
-## The Windows folder in the cloud
+## The Windows user files in the cloud
 
-I started with my Windows profile folder (Documents, Pictures, Videos): 52.6 GiB. A few choices:
+I started with my Windows user files (Documents, Pictures, Videos): 52.6 GiB. A few choices:
 
 1. **A plain copy, readable in Drive.** I can open any file from my phone without restoring anything. The price is no encryption.
 2. **`rclone sync` with a versions folder.** The cloud mirrors the disk, but whatever would be deleted or overwritten goes to a dated folder (`_versoes/2026-11-27/`) instead of disappearing. Versions older than 6 months are removed.
